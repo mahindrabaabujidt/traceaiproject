@@ -1,0 +1,16 @@
+{
+  "name": "TRACE — Trace Organiser Memory",
+  "short_name": "TRACE",
+  "description": "TRACE AI-Powered Organizational Memory System & Knowledge Library",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ff",
+  "theme_color": "#5b21b6",
+  "icons": [
+    {
+      "src": "/static/trace-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

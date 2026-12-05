@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: project-echo-astronex
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn echo.app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ECHO_LLM_PROVIDER
+        value: auto

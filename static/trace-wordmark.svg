@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="TRACE AI — Trace Organiser Memory">
+  <defs>
+    <linearGradient id="wmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="55%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="wmGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7dc7d"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7410"/>
+    </linearGradient>
+    <linearGradient id="wmTextViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="wmRibbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Compact Icon Badge -->
+  <g transform="translate(8,8) scale(0.625)">
+    <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#wmBg)" stroke="url(#wmGold)" stroke-width="5"/>
+    <path d="M24 38 C24 33 28 29 33 29 H82 L71 45 H30 C26 45 24 42 24 38 Z" fill="url(#wmRibbon)"/>
+    <path d="M36 45 H52 V100 L36 93 Z" fill="#a78bfa"/>
+    <path d="M36 45 H46 V97 L36 93 Z" fill="url(#wmRibbon)" opacity="0.9"/>
+    <path d="M58 52 H81 L93 64 V95 C93 99 90 102 86 102 H58 C54 102 51 99 51 95 V59 C51 55 54 52 58 52 Z" fill="#ffffff" stroke="url(#wmGold)" stroke-width="2.2"/>
+    <path d="M58 67 L61 70 L66 64 M58 78 L61 81 L66 75 M58 89 L61 92 L66 86" fill="none" stroke="url(#wmGold)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="70" y="66" width="17" height="3.5" rx="1.7" fill="#7c3aed" opacity="0.6"/>
+    <rect x="70" y="77" width="17" height="3.5" rx="1.7" fill="#7c3aed" opacity="0.6"/>
+    <rect x="70" y="88" width="13" height="3.5" rx="1.7" fill="#7c3aed" opacity="0.6"/>
+    <path d="M84 22 C93 20 101 26 101 35 C101 40 98 45 93 47 C91 49 87 49 85 46 C84 42 87 38 84 34 C81 30 78 24 84 22 Z" fill="url(#wmGold)"/>
+    <line x1="106" y1="27" x2="112" y2="23" stroke="#f7dc7d" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="107" y1="35" x2="114" y2="35" stroke="#f7dc7d" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="105" y1="43" x2="111" y2="47" stroke="#f7dc7d" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Full Wordmark: TRACE AI -->
+  <text x="102" y="54" font-family="Inter, Segoe UI, system-ui, sans-serif" font-weight="800" font-size="40" letter-spacing="2" fill="url(#wmTextViolet)">TRACE</text>
+  <rect x="256" y="21" width="56" height="36" rx="10" fill="url(#wmBg)" stroke="url(#wmGold)" stroke-width="2"/>
+  <text x="284" y="47" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5" fill="url(#wmGold)">AI</text>
+
+  <!-- Subtitle -->
+  <line x1="102" y1="70" x2="126" y2="70" stroke="url(#wmGold)" stroke-width="2" stroke-linecap="round"/>
+  <text x="134" y="74" font-family="Inter, Segoe UI, system-ui, sans-serif" font-weight="600" font-size="11.5" letter-spacing="2.2" fill="#5b21b6">TRACE ORGANISER MEMORY</text>
+  <line x1="352" y1="70" x2="376" y2="70" stroke="url(#wmGold)" stroke-width="2" stroke-linecap="round"/>
+</svg>

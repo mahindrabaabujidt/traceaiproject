@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TRACE Icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="55%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7dc7d"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7410"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </linearGradient>
+    <linearGradient id="foldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Violet & Metallic Gold Crest -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="4.5"/>
+
+  <!-- Folded Ribbon 'T' Crossbar -->
+  <path d="M24 38 C24 33 28 29 33 29 H82 L71 45 H30 C26 45 24 42 24 38 Z" fill="url(#ribbonGrad)"/>
+  <!-- Folded Ribbon 'T' Stem -->
+  <path d="M36 45 H52 V100 L36 93 Z" fill="url(#foldGrad)"/>
+  <path d="M36 45 H46 V97 L36 93 Z" fill="url(#ribbonGrad)" opacity="0.88"/>
+
+  <!-- Organized Checklist Document Card -->
+  <path d="M58 52 H81 L93 64 V95 C93 99 90 102 86 102 H58 C54 102 51 99 51 95 V59 C51 55 54 52 58 52 Z" fill="#ffffff" stroke="url(#goldGrad)" stroke-width="2"/>
+  <path d="M81 52 V64 H93" fill="#ede9fe"/>
+  <!-- Gold Checkmarks & Lavender Lines -->
+  <path d="M58 67 L61 70 L66 64" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="66" width="17" height="3.2" rx="1.6" fill="#7c3aed" opacity="0.55"/>
+  <path d="M58 78 L61 81 L66 75" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="77" width="17" height="3.2" rx="1.6" fill="#7c3aed" opacity="0.55"/>
+  <path d="M58 89 L61 92 L66 86" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="88" width="13" height="3.2" rx="1.6" fill="#7c3aed" opacity="0.55"/>
+
+  <!-- Metallic Gold Neural Memory Spark -->
+  <path d="M84 22 C93 20 101 26 101 35 C101 40 98 45 93 47 C91 49 87 49 85 46 C84 42 87 38 84 34 C81 30 78 24 84 22 Z" fill="url(#goldGrad)"/>
+  <line x1="106" y1="27" x2="112" y2="23" stroke="#f7dc7d" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="107" y1="35" x2="114" y2="35" stroke="#f7dc7d" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="105" y1="43" x2="111" y2="47" stroke="#f7dc7d" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

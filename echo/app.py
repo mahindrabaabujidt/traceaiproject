@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import os
 import re
+import tempfile
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -41,7 +43,19 @@ from .store import MemoryStore
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 STATIC_DIR = BASE_DIR / "static"
-DB_PATH = BASE_DIR / "echo_memory.db"
+
+
+def _default_data_dir() -> Path:
+    """Use writable temp storage on read-only serverless runtimes such as Vercel."""
+    custom = os.getenv("ECHO_DATA_DIR", "").strip()
+    if custom:
+        return Path(custom)
+    if os.getenv("VERCEL") or os.getenv("VERCEL_ENV") or not os.access(BASE_DIR, os.W_OK):
+        return Path(tempfile.gettempdir()) / "trace_echo"
+    return BASE_DIR
+
+
+DB_PATH = Path(os.getenv("ECHO_DB_PATH") or (_default_data_dir() / "echo_memory.db"))
 
 
 def _resolve_user_id(request: Request, role: UserRole) -> str:
